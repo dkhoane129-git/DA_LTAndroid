@@ -1,3 +1,4 @@
+// SV C | Phạm Duy Tân | MSSV 2374802010451 | Tài khoản và tiện ích
 package com.spendwise.app.adapter
 
 import android.view.LayoutInflater
